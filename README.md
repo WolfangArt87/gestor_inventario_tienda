@@ -1,0 +1,1 @@
+# gestor_inventario_tienda
